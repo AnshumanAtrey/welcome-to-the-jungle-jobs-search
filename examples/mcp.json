@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "welcome-to-the-jungle-jobs-search": {
+      "url": "https://mcp.apify.com?tools=anshumanatrey/welcome-to-the-jungle-jobs-search",
+      "headers": {
+        "Authorization": "Bearer <YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}
