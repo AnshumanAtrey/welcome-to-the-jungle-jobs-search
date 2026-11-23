@@ -98,6 +98,7 @@ Nothing is required. Type a job title and press Start, or press Start with the f
 | Business sectors (`industries`) | Industries as the site names them: Software, FinTech, Banking, Health, Cyber Security |
 | Language of the ad (`jobLanguage`) | en, fr, de, es, it, nl or pt |
 | Number of jobs (`maxJobs`) | How many, newest first: 100 by default, 0 for every match |
+| Only new jobs (`onlyNewJobs`) | On: a run again returns only jobs no earlier run of it delivered, so a schedule never gets or pays for a job twice. Off by default |
 | Full details (`includeDetails`) | Adds the description, experience wanted and recruitment process as text and HTML, skills, tools, start date, the company's website and apply link |
 | Leave out words (`excludeTerms`) | Drops jobs whose title has these words, such as senior or stage |
 | Wider match (`searchDescriptions`) | Every job whose title, summary or profile wanted holds your words |

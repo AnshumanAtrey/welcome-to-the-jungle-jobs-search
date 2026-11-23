@@ -39,6 +39,7 @@ Source: https://github.com/AnshumanAtrey/welcome-to-the-jungle-jobs-search
 - Business sectors (industries): industries as the site names them, such as Software, FinTech, Banking, Health.
 - Language of the ad (jobLanguage): en, fr, de, es, it, nl or pt.
 - Number of jobs (maxJobs): 100 by default, 0 for every match.
+- Only new jobs (onlyNewJobs): on, a run again returns only jobs no earlier run of it delivered, so a schedule never pays for a job twice.
 - Full details (includeDetails): adds the description, experience wanted, recruitment process, skills, tools, start date, the company's website and apply link.
 - Leave out words (excludeTerms): drops jobs whose title has these words.
 - Wider match (searchDescriptions): every job whose title, summary or profile wanted holds the words.
