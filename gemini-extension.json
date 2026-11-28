@@ -1,0 +1,21 @@
+{
+  "name": "welcome-to-the-jungle-jobs-search",
+  "version": "1.0.0",
+  "description": "Search every Welcome to the Jungle job in France, the UK, the US and Europe by title, city, contract and pay. Newest first, with salary and remote policy.",
+  "mcpServers": {
+    "welcome-to-the-jungle-jobs-search": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/welcome-to-the-jungle-jobs-search",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}
