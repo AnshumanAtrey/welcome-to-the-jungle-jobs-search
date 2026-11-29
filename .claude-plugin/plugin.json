@@ -1,0 +1,13 @@
+{
+  "name": "welcome-to-the-jungle-jobs-search",
+  "displayName": "Welcome to the Jungle Jobs Scraper & API - Otta, WTTJ, Salary",
+  "description": "Search every Welcome to the Jungle job in France, the UK, the US and Europe by title, city, contract and pay. Newest first, with salary and remote policy.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "homepage": "https://apify.com/anshumanatrey/welcome-to-the-jungle-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/welcome-to-the-jungle-jobs-search",
+  "license": "MIT"
+}

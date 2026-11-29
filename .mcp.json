@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "welcome-to-the-jungle-jobs-search": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=anshumanatrey/welcome-to-the-jungle-jobs-search"
+    }
+  }
+}

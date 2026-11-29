@@ -1,0 +1,14 @@
+{
+  "name": "welcome-to-the-jungle-jobs-search",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "welcome-to-the-jungle-jobs-search",
+      "source": "./",
+      "description": "Search every Welcome to the Jungle job in France, the UK, the US and Europe by title, city, contract and pay. Newest first, with salary and remote policy."
+    }
+  ]
+}
